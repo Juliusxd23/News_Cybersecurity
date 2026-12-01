@@ -18,6 +18,7 @@
 - https://github.com/yogsec/Hacking-Tools
 - https://opensourcesecurityindex.io
 - https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
+- https://darkradar.com/reports
 - https://goosint.com
 - https://list.latio.tech
 - https://cybersectools.com
